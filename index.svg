@@ -1,0 +1,36 @@
+<?xml version="1.0" standalone="yes"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-120 0 240 120" shape-rendering="crispEdges">
+  <g id="qrcode"/>
+  <foreignObject x="-120" y="0" width="120" height="120">
+    <body xmlns="http://www.w3.org/1999/xhtml" style="padding:8px; margin:0; box-sizing:border-box; font-family:system-ui,sans-serif; background:#0f172a; color:#f8fafc; height:100%">
+      <div style="height:100%; display:flex; flex-direction:column; gap:6px;">
+        <label style="font-size:9px; color:#94a3b8; font-weight:600;">QR Data (MIT - Dali Parlindungan)</label>
+        <textarea id="text" style="flex:1; width:100%; box-sizing:border-box; border-radius:6px; border:1px solid #334155; background:#1e293b; color:#f8fafc; padding:6px; font-size:10px; resize:none;">https://dntpos.my.id</textarea>
+      </div>
+      <script type="application/ecmascript" src="qrcode.js"></script>
+      <script type="application/ecmascript">
+var elem = document.getElementById("qrcode");
+var qrcode = new QRCode(elem, {
+    width : 120,
+    height : 120,
+    quietZone : 2,
+    useSVG : true
+});
+
+function makeCode () {
+    var elText = document.getElementById("text");
+    if (elText.value === "") {
+        return;
+    }
+    qrcode.makeCode(elText.value);
+}
+
+makeCode();
+
+document.getElementById("text").onkeyup = function () {
+    makeCode();
+};
+</script>
+    </body>
+  </foreignObject>
+</svg>

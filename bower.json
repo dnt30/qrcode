@@ -1,0 +1,19 @@
+{
+  "name": "qrcode.js",
+  "version": "1.0.0",
+  "homepage": "https://dntpos.my.id",
+  "authors": [
+    "Dali Parlindungan <https://dntpos.my.id>"
+  ],
+  "license": "MIT",
+  "description": "High-resolution crisp cross-browser QRCode generator for JavaScript",
+  "main": "qrcode.js",
+  "ignore": [
+    "bower_components",
+    "node_modules",
+    "index.html",
+    "index.svg",
+    "jquery.min.js",
+    "qrcode.min.js"
+  ]
+}
