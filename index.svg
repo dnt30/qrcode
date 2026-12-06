@@ -5,7 +5,7 @@
     <body xmlns="http://www.w3.org/1999/xhtml" style="padding:8px; margin:0; box-sizing:border-box; font-family:system-ui,sans-serif; background:#0f172a; color:#f8fafc; height:100%">
       <div style="height:100%; display:flex; flex-direction:column; gap:6px;">
         <label style="font-size:9px; color:#94a3b8; font-weight:600;">QR Data (MIT - Dali Parlindungan)</label>
-        <textarea id="text" style="flex:1; width:100%; box-sizing:border-box; border-radius:6px; border:1px solid #334155; background:#1e293b; color:#f8fafc; padding:6px; font-size:10px; resize:none;">https://dntpos.my.id</textarea>
+        <textarea id="text" style="flex:1; width:100%; box-sizing:border-box; border-radius:6px; border:1px solid #334155; background:#1e293b; color:#f8fafc; padding:6px; font-size:10px; resize:none;">https://www.instagram.com/dali_parlindungan/</textarea>
       </div>
       <script type="application/ecmascript" src="qrcode.js"></script>
       <script type="application/ecmascript">

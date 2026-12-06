@@ -5,9 +5,9 @@
  * - Enhanced for crisp high-resolution Canvas & SVG rendering.
  * - This library has no dependencies.
  *
- * @author Dali Parlindungan (https://dntpos.my.id)
+ * @author Dali Parlindungan (https://www.instagram.com/dali_parlindungan/)
  * @license MIT License - Copyright (c) 2026 Dali Parlindungan
- * @see <a href="https://dntpos.my.id" target="_blank">https://dntpos.my.id</a>
+ * @see <a href="https://www.instagram.com/dali_parlindungan/" target="_blank">https://www.instagram.com/dali_parlindungan/</a>
  * @see <a href="http://www.d-project.com/" target="_blank">http://www.d-project.com/</a>
  */
 var QRCode;
@@ -564,17 +564,17 @@ var QRCode;
 	 * @class QRCode
 	 * @constructor
 	 * @example 
-	 * new QRCode(document.getElementById("test"), "https://dntpos.my.id");
+	 * new QRCode(document.getElementById("test"), "https://www.instagram.com/dali_parlindungan/");
 	 *
 	 * @example
 	 * var oQRCode = new QRCode("test", {
-	 *    text : "https://dntpos.my.id",
+	 *    text : "https://www.instagram.com/dali_parlindungan/",
 	 *    width : 1024,
 	 *    height : 1024
 	 * });
 	 * 
 	 * oQRCode.clear(); // Clear the QRCode.
-	 * oQRCode.makeCode("https://dntpos.my.id"); // Re-create the QRCode.
+	 * oQRCode.makeCode("https://www.instagram.com/dali_parlindungan/"); // Re-create the QRCode.
 	 *
 	 * @param {HTMLElement|String} el target element or 'id' attribute of element.
 	 * @param {Object|String} vOption
